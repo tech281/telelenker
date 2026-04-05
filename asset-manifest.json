@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/telelenker/static/css/main.428f98a0.css",
+    "main.js": "/telelenker/static/js/main.754d9a80.js",
+    "static/js/453.af205ec6.chunk.js": "/telelenker/static/js/453.af205ec6.chunk.js",
+    "index.html": "/telelenker/index.html",
+    "main.428f98a0.css.map": "/telelenker/static/css/main.428f98a0.css.map",
+    "main.754d9a80.js.map": "/telelenker/static/js/main.754d9a80.js.map",
+    "453.af205ec6.chunk.js.map": "/telelenker/static/js/453.af205ec6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.428f98a0.css",
+    "static/js/main.754d9a80.js"
+  ]
+}
